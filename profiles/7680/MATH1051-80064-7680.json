@@ -45,8 +45,8 @@
                     "special_indicator_text": "Identity Verified"
                 },
                 {
-                    "special_indicators_class": "icon--how-youll-learn--multiple-circle-1 icon-text--small",
-                    "special_indicator_text": "In-person"
+                    "special_indicators_class": "icon--engineering-and-computing--laptop icon-text--small",
+                    "special_indicator_text": "Online"
                 }
             ],
             "weighting": "<dd>15%</dd>",
@@ -73,8 +73,8 @@
                     "special_indicator_text": "Identity Verified"
                 },
                 {
-                    "special_indicators_class": "icon--how-youll-learn--multiple-circle-1 icon-text--small",
-                    "special_indicator_text": "In-person"
+                    "special_indicators_class": "icon--engineering-and-computing--laptop icon-text--small",
+                    "special_indicator_text": "Online"
                 }
             ],
             "weighting": "<dd>15%</dd>",
@@ -82,7 +82,7 @@
             "learning_objectives": "L01, L02, L03",
             "mode": "Written",
             "category": "Examination",
-            "task_description": "<div class=\"collapsible collapsible--text\">\n<p>The competency test will be conducted in the second applied class of week 4. Students who do not pass the competency test will be eligible to re-take a similar test. Up to two resits are available.</p>\n<button class=\"collapsible__toggle\">\n<span class=\"collapsible__open link--icon icon--standard--arrow-down-1\">Read full task description</span>\n<span class=\"collapsible__close link--icon icon--standard--arrow-up-1\">Hide full task description</span>\n</button>\n</div>",
+            "task_description": "<div class=\"collapsible collapsible--text\">\n<p>The competency test will be conducted in the second applied class of week 4. Students who do not pass the competency test will be eligible to re-take a similar test. Up to two resits are available.</p>\n<p>This assessment is invigilated via zoom, you will be required to submit your assessment item via gradescope at completion of the applied class.</p>\n<button class=\"collapsible__toggle\">\n<span class=\"collapsible__open link--icon icon--standard--arrow-down-1\">Read full task description</span>\n<span class=\"collapsible__close link--icon icon--standard--arrow-up-1\">Hide full task description</span>\n</button>\n</div>",
             "submission_guidelines": "<p>The competency test is completed within the scheduled applied class time and turned in at the end of the applied class.</p>",
             "deferral_or_extension": "<p>You may be able to <a href=\"https://my.uq.edu.au/information-and-services/manage-my-program/exams-and-assessment/deferring-exam#3\">defer this exam</a>.</p>",
             "late_submission": "<p>There are no late submissions as the competency test is completed in the scheduled applied class.</p>",
@@ -97,8 +97,8 @@
                     "special_indicator_text": "Identity Verified"
                 },
                 {
-                    "special_indicators_class": "icon--how-youll-learn--multiple-circle-1 icon-text--small",
-                    "special_indicator_text": "In-person"
+                    "special_indicators_class": "icon--engineering-and-computing--laptop icon-text--small",
+                    "special_indicator_text": "Online"
                 }
             ],
             "weighting": "<dd>15%</dd>",
@@ -106,7 +106,7 @@
             "learning_objectives": "L01, L02, L03, L04, L05",
             "mode": "Written",
             "category": "Quiz",
-            "task_description": "<div class=\"collapsible collapsible--text\">\n<p>Ten problems will be released in Week 3. Students are encouraged to work through these problems over the following weeks, using them to develop their mathematical understanding and problem-solving skills.</p>\n<p>In Week 7, students will complete a 60-minute quiz consisting of three questions randomly selected from the ten previously released problems.</p>\n<p>Students will be expected to demonstrate their ability to solve these problems independently under supervised assessment conditions.</p>\n<button class=\"collapsible__toggle\">\n<span class=\"collapsible__open link--icon icon--standard--arrow-down-1\">Read full task description</span>\n<span class=\"collapsible__close link--icon icon--standard--arrow-up-1\">Hide full task description</span>\n</button>\n</div>",
+            "task_description": "<div class=\"collapsible collapsible--text\">\n<p>Ten problems will be released in Week 3. Students are encouraged to work through these problems over the following weeks, using them to develop their mathematical understanding and problem-solving skills.</p>\n<p>In Week 7, students will complete a 60-minute quiz consisting of three questions randomly selected from the ten previously released problems.</p>\n<p>Students will be expected to demonstrate their ability to solve these problems independently under supervised assessment conditions.</p>\n<p>This assessment is invigilated via zoom, you will be required to submit your assessment item via gradescope at completion of the applied class.</p>\n<button class=\"collapsible__toggle\">\n<span class=\"collapsible__open link--icon icon--standard--arrow-down-1\">Read full task description</span>\n<span class=\"collapsible__close link--icon icon--standard--arrow-up-1\">Hide full task description</span>\n</button>\n</div>",
             "submission_guidelines": "<p>The quiz will be submitted at the end of your class.</p>",
             "deferral_or_extension": "<p>You may be able to <a href=\"https://my.uq.edu.au/information-and-services/manage-my-program/exams-and-assessment/deferring-exam#3\">defer this exam</a>.</p>",
             "late_submission": "<p>There are no late submissions as the quiz is completed in the scheduled applied class.</p>",
